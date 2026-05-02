@@ -1,0 +1,14 @@
+{
+  "name": "tokenwatch",
+  "version": "0.1.0",
+  "description": "A local proxy that tracks what your LLM API calls cost and stops them at a budget you set.",
+  "type": "module",
+  "bin": { "tokenwatch": "bin/tokenwatch.js" },
+  "scripts": {
+    "start": "node bin/tokenwatch.js serve",
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["llm", "openai", "anthropic", "cost", "budget", "proxy", "tokens"],
+  "license": "MIT"
+}
